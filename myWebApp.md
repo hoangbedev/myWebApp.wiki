@@ -1,6 +1,6 @@
 # PHP Programming
 ## Chương 1: Giới thiệu về PHP và Laravel
-Khoá học Coursera – Khóa 1 – Module 1
+### Khoá học Coursera – Khóa 1 – Module 1
 
 1.1 Giới thiệu về PHP
 
