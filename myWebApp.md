@@ -1,61 +1,120 @@
-**Php Programming**
-Chương 1: Giới thiệu về Php và Laravel
-Khoá Coursera (Khóa 1):
+PHP Programming
+Chương 1: Giới thiệu về PHP và Laravel
+Khoá học Coursera – Khóa 1 – Module 1
 
-Module 1:
+1.1 Giới thiệu về PHP
 
-1.1 Giới thiệu PHP PHP (Hypertext Preprocessor) là một ngôn ngữ lập trình kịch bản mã nguồn mở được sử dụng rộng rãi, đặc biệt phù hợp cho việc phát triển web. Nó có thể được nhúng trực tiếp vào các tệp HTML.
+PHP (viết tắt của Hypertext Preprocessor) là một ngôn ngữ lập trình kịch bản mã nguồn mở, chuyên dùng để phát triển các ứng dụng web động.
 
-PHP ban đầu được tạo ra bởi Rasmus Lerdorf vào năm 1994. Đến nay, nó đã trở thành một trong những ngôn ngữ phổ biến nhất để xây dựng các trang web động.
+PHP có thể được nhúng trực tiếp vào các tệp HTML.
 
-1.2 Cú pháp PHP Mã PHP luôn được đặt trong các thẻ < ?php và ? >. Một câu lệnh PHP kết thúc bằng dấu chấm phẩy (;).
+Được tạo bởi Rasmus Lerdorf vào năm 1994.
+
+Hiện nay là một trong những ngôn ngữ phổ biến nhất để xây dựng trang web.
+
+1.2 Cú pháp cơ bản trong PHP
+
+Mã PHP được đặt giữa thẻ <?php ... ?>.
+
+Mỗi câu lệnh kết thúc bằng dấu chấm phẩy ;.
+
+Biến
+
+Bắt đầu bằng ký tự $.
+
+Ví dụ: $ten = "PHP";
+
+Ghi chú (Comments)
+
+Ghi chú một dòng: //
+
+Ghi chú nhiều dòng:
+
+/* Ghi chú
+   nhiều dòng */
+
+
+Phân biệt chữ hoa/thường
+
+Tên biến: phân biệt chữ hoa/thường ($Name khác $name).
+
+Từ khóa, hàm, class: không phân biệt chữ hoa/thường.
+
+1.3 Cấu trúc điều khiển
+
+Câu lệnh điều kiện
+
+if, else, elseif: thực hiện các nhánh mã dựa trên điều kiện.
+
+switch: chọn một trong nhiều trường hợp để thực thi.
 
 Ví dụ:
 
-PHP
+$diem = 8;
+if ($diem >= 9) {
+    echo "Xuất sắc!";
+} elseif ($diem >= 7) {
+    echo "Giỏi!";
+} else {
+    echo "Cố gắng hơn nhé!";
+}
 
-Biến: Biến trong PHP bắt đầu bằng ký tự $.
 
-Ghi chú (Comment): Bạn có thể sử dụng // cho một dòng hoặc /* ... */ cho nhiều dòng để ghi chú.
+Vòng lặp
 
-Phân biệt chữ hoa/thường: Các từ khóa, hàm, và lớp (class) không phân biệt chữ hoa/thường (case-insensitive). Tuy nhiên, tên biến lại phân biệt chữ hoa/thường (case-sensitive).
+for: lặp với số lần xác định.
 
-1.3 Cấu trúc điều khiển Cấu trúc điều khiển giúp bạn kiểm soát luồng thực thi của chương trình.
+while: lặp khi điều kiện còn đúng.
 
-Câu lệnh điều kiện (Conditional Statements):
+do...while: thực hiện ít nhất một lần trước khi kiểm tra điều kiện.
 
-if...else...elseif: Dùng để thực thi các khối mã khác nhau dựa trên các điều kiện.
-
-switch: Dùng để chọn một trong nhiều khối mã để thực thi.
-
-Ví dụ:
-
-= 9) { echo "Xuất sắc!"; } elseif ($diem >= 7) { echo "Giỏi!"; } else { echo "Cố gắng hơn nhé!"; } ?>
-Vòng lặp (Loops):
-
-for: Lặp qua một khối mã một số lần nhất định.
-
-while: Lặp qua một khối mã chừng nào điều kiện còn đúng.
-
-do...while: Tương tự while, nhưng khối mã sẽ được thực thi ít nhất một lần.
-
-foreach: Lặp qua các phần tử của một mảng.
+foreach: lặp qua từng phần tử trong mảng.
 
 Ví dụ:
 
-"; } ?>
-1.4 Hàm
+for ($i = 1; $i <= 5; $i++) {
+    echo "Dòng thứ $i<br>";
+}
 
-1.5 Vai trò của PHP trong phát triển ứng dụng web PHP đóng vai trò là ngôn ngữ phía máy chủ (server-side). Khi người dùng truy cập một trang web, máy chủ sẽ xử lý mã PHP để tạo ra một tệp HTML thuần rồi gửi về trình duyệt của người dùng.
+1.4 Hàm trong PHP
 
-Tạo nội dung động: Tạo ra các trang web có nội dung thay đổi linh hoạt (ví dụ: hiển thị bài viết mới, danh sách sản phẩm).
+Dùng để đóng gói các khối mã lặp lại, dễ bảo trì và tái sử dụng.
 
-Xử lý biểu mẫu (Form Handling): Thu thập dữ liệu từ các biểu mẫu HTML (ví dụ: đăng ký, đăng nhập).
+Cú pháp:
 
-Tương tác với cơ sở dữ liệu: Kết nối và thao tác với các hệ quản trị cơ sở dữ liệu như MySQL, PostgreSQL để lưu trữ và truy xuất dữ liệu.
+function tenHam($thamSo) {
+    return $giaTri;
+}
 
-Quản lý phiên (Session Management): Lưu trữ thông tin người dùng giữa các lần truy cập trang.
 
-Tạo API: Xây dựng các dịch vụ web để ứng dụng khác có thể tương tác.
+Gọi hàm:
 
-Hầu hết các trang web lớn như WordPress, Facebook, Wikipedia đều được xây dựng hoặc có sử dụng PHP, cho thấy tầm quan trọng của ngôn ngữ này trong ngành công nghiệp web.
+tenHam("giá trị");
+
+1.5 Vai trò của PHP trong phát triển ứng dụng web
+
+PHP hoạt động như một ngôn ngữ lập trình phía máy chủ (server-side), xử lý logic và dữ liệu trước khi gửi kết quả ra trình duyệt người dùng dưới dạng HTML.
+
+Các vai trò chính của PHP:
+
+Tạo nội dung động trên trang web.
+
+Xử lý biểu mẫu HTML (form): đăng ký, đăng nhập,...
+
+Kết nối và thao tác với cơ sở dữ liệu (MySQL, PostgreSQL,...).
+
+Quản lý phiên (session): lưu thông tin người dùng.
+
+Tạo API để giao tiếp với các hệ thống khác.
+
+PHP được sử dụng bởi nhiều nền tảng lớn như WordPress, Facebook, Wikipedia,...
+
+1.6 Laravel – Giới thiệu sơ lược
+
+Laravel là một framework PHP hiện đại, được thiết kế để giúp lập trình viên phát triển ứng dụng web nhanh chóng và hiệu quả.
+
+Áp dụng mô hình MVC (Model - View - Controller).
+
+Cung cấp sẵn các chức năng như: routing, session, authentication, validation, Blade template, Artisan CLI,...
+
+Tối ưu cho bảo trì mã nguồn và mở rộng hệ thống.
