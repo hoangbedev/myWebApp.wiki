@@ -42,7 +42,7 @@ DB_DATABASE=ecommerce
 DB_USERNAME=root
 DB_PASSWORD=
 ## User Story 4
-Cấu trúc code Laravel
+### Cấu trúc code Laravel
 ecommerce/
 │
 ├── app/                
@@ -59,4 +59,4 @@ ecommerce/
 ├── routes/             # web.php, api.php định nghĩa route
 ├── storage/            # Log, cache, file upload
 ├── tests/              # Unit test
-└── vendor/             # Thư viện cài bằng Composer
+└── vendor/             # Thư viện cài bằng Composerposer
