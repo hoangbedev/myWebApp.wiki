@@ -32,21 +32,23 @@ Thiết lập đường dẫn để bộ điều khiển (Controller) lấy, x�
 
 Thiết lập đường dẫn để thực hiện yêu cầu từ bộ hiển thị (View) — tương tác và dữ liệu người dùng — để Controller nhận và xử lý logic nghiệp vụ hoặc gửi dữ liệu phản hồi.
 
-#  User Story 6
+# User Story 6
 
 ## Controller
 
 ### Khái niệm:
 Controller là nơi xử lý logic của ứng dụng. Nó nhận request từ Route, xử lý dữ liệu (Model) và trả về response (View hoặc JSON).
 
-###  Tạo Controller:
+### Tạo Controller:
+
 ```bash
 php artisan make:controller ProductController
+```
 
 Controller là một Class.
 Phương thức trong Controller dùng để mô tả, xử lý các vận hành và logic nghiệp vụ.
 
-###  Ví dụ:
+### Ví dụ:
 ```bash
 namespace App\Http\Controllers;
 
