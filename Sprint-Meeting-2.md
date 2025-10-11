@@ -56,6 +56,7 @@ Laravel là một trong những framework PHP phổ biến nhất hiện nay, ph
 # User Story 4
 
 ## Cấu trúc code Laravel
+```bash
 ecommerce/
 │
 ├── app/ # Logic ứng dụng
@@ -73,6 +74,7 @@ ecommerce/
 ├── storage/ # Log, cache, file upload
 ├── tests/ # Unit test
 └── vendor/ # Thư viện cài bằng Composer
----
+```
+
 
 
