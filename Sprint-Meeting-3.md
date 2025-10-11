@@ -25,7 +25,7 @@ Route::get('/user/{id}', function ($id) {
 
 // Route gọi tới Controller
 Route::get('/products', [ProductController::class, 'index']);
-
+```
 ### Route trong ứng dụng web:
 
 Thiết lập đường dẫn để bộ điều khiển (Controller) lấy, xử lý hoặc gửi dữ liệu (Model) ra bộ hiển thị (View).
